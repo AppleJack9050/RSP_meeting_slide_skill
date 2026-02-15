@@ -1,0 +1,4 @@
+interface:
+  display_name: "rsp-slide-generator"
+  short_description: "Generate PhD RSP slide requirements packs"
+  default_prompt: "My name is SiCheng Zhao, UCD(University College Dublin) PhD student. I need to generate slides for my RSP meeting please help me"

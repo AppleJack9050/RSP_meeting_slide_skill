@@ -1,12 +1,7 @@
 ---
 name: rsp-slide-generator
-description: >
-  Use this skill exclusively to generate an academic Markdown slide deck for a
-  PhD Supervision & Research Studies Panel (RSP) meeting. The slides MUST clearly
-  present the user’s research progress so far and their future research plan,
-  using existing papers stored in assets/ as evidence. Slide structure is
-  flexible, but all required content keypoints must be covered. Do NOT use this
-  skill for non-slide outputs.
+description:
+  Use this skill exclusively to generate an academic Markdown slide deck for a PhD Supervision & Research Studies Panel (RSP) meeting. The slides MUST clearly present the user’s research progress so far and their future research plan, using existing papers stored in assets/ as evidence. Slide structure is flexible, but all required content keypoints must be covered. Do NOT use this  skill for non-slide outputs.
 ---
 
 ## Scope (strict)
@@ -36,100 +31,74 @@ If something cannot be verified, mark it clearly.
 
 ---
 
-## Required content keypoints (non-negotiable)
+## Assets file description
+- `2025_CISP_BMEI_Sicheng.pdf`: actually paper
+- `2025_AICS_Sicheng.pdf`: actually paper
+- `2026_IEMSS_Glacier_3D_Sicheng.pdf`: actually paper
+- `2026_Elsevier_Sicheng.pdf`: actually paper
+- `paper_list.csv`: a CSV file containing the publication list, status, and filenames for the papers in assets/
+- 
+---
 
-The generated slide deck MUST collectively cover ALL of the following
-keypoints. How they are distributed across slides is flexible.
-
-### 1. PhD context and research direction
-- Research area and problem domain
-- Core motivation and research gap
-- Overall thesis direction
-
-### 2. Research objectives / questions
-- High-level research questions or hypotheses
-- Concrete objectives defining PhD scope
-- Criteria for evaluating success
-
-### 3. Research progress so far (critical)
-This section MUST be explicit and evidence-based.
-
-Include:
-- What has been completed so far(all the paper list on assets are completed except assets\2026Elsevier_Sicheng.pdf)
-- What is currently ongoing(the only ongoing paper is assets\2026Elsevier_Sicheng.pdf which I am targetting to Expert Systems with Application journal)
-- What outputs have been produced
-
-Progress MUST reference:
-- Papers in `assets/` (by filename)
-- Implemented methods or systems
-- Conducted experiments
-- Obtained results (quantitative or qualitative)
+## Research Goal 
+ - The research goal could refer research_goal.md.
 
 ---
 
-### 4. Technical contributions
-- Novel methods, models, frameworks, or analyses
-- What is non-trivial or original
-- How the work advances the state of the art (conservatively stated)
+## Required outline
 
-Each contribution should be traceable to an asset or ongoing work item.
+1. **Title & Context**
+   - PhD topic and research area
+   - Your role and supervisory team
+   - Academic context of the work
 
----
+2. **Research Background & Motivation**
+   - Broader problem space
+   - Why the problem is important
+   - Practical or scientific relevance
 
-### 5. Evidence and validation
-- Experimental setup (datasets, metrics, baselines)
-- Key results achieved so far
-- What has been validated vs what remains unvalidated
-- Limitations discovered through experiments
+3. **Research Focus / Questions**
+   - Main research direction
+   - Central questions or hypotheses
+   - Scope of the PhD work
 
----
+4. **Overall Research Approach**
+   - General methodology
+   - Type of models / systems / analysis used
+   - How questions are addressed conceptually
 
-### 6. Publications and outputs
-- Published papers
-- Papers under review
-- Drafts / works in preparation
+5. **Work Completed**
+   - Methods or systems developed
+   - Experiments or studies finished
+   - Milestones achieved so far
 
-Each item must include status and relation to thesis progress.
+6. **Key Results / Findings**
+   - Main observations
+   - Performance trends or qualitative insights
+   - Evidence of contribution or progress
 
----
+7. **Publications & Outputs**
+   - Peer-reviewed publications
+   - Submissions or drafts
+   - Other research outputs (software, datasets, etc.)
 
-### 7. Gaps and open challenges
-- Technical or methodological gaps identified so far
-- Limitations of current results
-- Why these gaps matter for completing the thesis
+8. **Current Work**
+   - Active research components
+   - Ongoing experiments or refinements
+   - Extensions of completed work
 
----
+9. **Next Research Steps**
+   - Immediate continuation of research
+   - Planned extensions or new directions
+   - Preparation for further outputs
 
-### 8. Future research plan (critical)
-This section MUST be concrete and milestone-driven.
-
-Include:
-- Short-term plan (next 3–6 months)
-- Medium-term plan (6–12 months)
-- Remaining PhD work (high-level)
-
-For each planned item:
-- Objective
-- Expected output (experiment, paper, system)
-- Evaluation strategy
-
----
-
-### 9. Risks and mitigation
-- Technical risks
-- Data / resource risks
-- Timeline risks
-- Specific mitigation strategies
-
----
-
-### 10. Expected thesis outcomes
-- Final thesis contributions
-- Expected publications
-- Broader impact or applicability (if relevant)
+10. **Summary & Direction**
+    - Overall progress to date
+    - Coherence of the research trajectory
+    - Forward-looking research direction
 
 ---
 
 ## Output format (mandatory)
 
-The output MUST be a Markdown slide deck.
+The output MUST be a powerpoint slide file written on the hard drive.

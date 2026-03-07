@@ -41,64 +41,58 @@ If something cannot be verified, mark it clearly.
 ---
 
 ## Research Goal 
- - The research goal could refer research_goal.md.
+ - The research goal could refer [research_goal.md] in the assets.
 
 ---
 
-## Required outline
+## Revised Outline
 
 1. **Title & Context**
-   - PhD topic and research area
-   - Your role and supervisory team
-   - Academic context of the work
+   - PhD topic and research area  
+   - Your role and supervisory team  
+   - Academic and institutional context of the work  
 
 2. **Research Background & Motivation**
-   - Broader problem space
-   - Why the problem is important
-   - Practical or scientific relevance
+   - Broader problem space and prior work  
+   - Why the problem is important  
+   - Scientific, technical, or practical relevance  
 
 3. **Research Focus / Questions**
-   - Main research direction
-   - Central questions or hypotheses
-   - Scope of the PhD work
+   - Main research direction  
+   - Central research questions or hypotheses  
+   - Scope and boundaries of the PhD work  
 
 4. **Overall Research Approach**
-   - General methodology
-   - Type of models / systems / analysis used
-   - How questions are addressed conceptually
+   - General methodological strategy  
+   - Types of models, systems, or analyses employed  
+   - Conceptual approach to addressing the research questions  
 
 5. **Work Completed**
-   - Methods or systems developed
-   - Experiments or studies finished
-   - Milestones achieved so far
+   - Methods, frameworks, or systems developed  
+   - Experiments, simulations, or studies conducted  
+   - Major milestones achieved and validation activities  
 
-6. **Key Results / Findings**
-   - Main observations
-   - Performance trends or qualitative insights
-   - Evidence of contribution or progress
+6. **Publications & Outputs**
+   - Peer-reviewed publications  
+   - Manuscripts under review or in preparation  
+   - Other research outputs (e.g., software, datasets, tools)  
 
-7. **Publications & Outputs**
-   - Peer-reviewed publications
-   - Submissions or drafts
-   - Other research outputs (software, datasets, etc.)
+7. **Current Work**
+   - Active research components  
+   - Ongoing experiments, analyses, or refinements  
+   - Extensions or deeper exploration of completed work 
+   here you could refer to [RDPD.md] in the assets.
+8. **Next Research Steps**
+   - Immediate next phases of research  
+   - Planned extensions, comparisons, or new directions  
+   - Preparation for publications, thesis chapters, or dissemination  
 
-8. **Current Work**
-   - Active research components
-   - Ongoing experiments or refinements
-   - Extensions of completed work
-
-9. **Next Research Steps**
-   - Immediate continuation of research
-   - Planned extensions or new directions
-   - Preparation for further outputs
-
-10. **Summary & Direction**
-    - Overall progress to date
-    - Coherence of the research trajectory
-    - Forward-looking research direction
-
+9. **Summary & Direction**
+   - Overall progress to date  
+   - Coherence and integration of the research trajectory  
+   - Forward-looking direction toward thesis completion  
 ---
 
 ## Output format (mandatory)
 
-The output MUST be a powerpoint slide file written on the hard drive.
+The output MUST be a latex version of slide written on the hard drive.

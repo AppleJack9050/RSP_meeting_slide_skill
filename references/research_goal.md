@@ -1,30 +1,26 @@
-# PhD Research Goal: Efficient 3D Glacier Reconstruction
+# PhD Research Goal: Modular and Efficient 3D Environmental Reconstruction Pipelines
 
 ## Primary Research Goal
 
-The primary goal of this PhD research is to develop **computationally efficient 3D glacier reconstruction methods** by integrating **deep learning–based perception and representation models** with geometric 3D reconstruction techniques, enabling accurate and scalable modeling of glacier surfaces from large-scale visual data.
+The primary goal of this PhD research is to develop **modular and automated 3D reconstruction pipelines** for **environmental informatics**, integrating **deep learning–based perception and representation models** with **geometric 3D reconstruction techniques**.  
+The research emphasizes **computational efficiency** and **scalability to large-scale datasets** as central design criteria, aiming to enable reliable and practical 3D modeling of natural environments from extensive visual and remote sensing data.  
+**Glacier reconstruction serves as a representative case study** for methodological development and evaluation.
 
 ---
 
 ## Research Objectives
 
-1. **Efficient 3D Glacier Modeling**  
-   Design reconstruction pipelines that significantly reduce **computational cost, memory usage, and processing time** when generating high-resolution 3D glacier models from aerial or UAV imagery.
+1. **Modular and Ergonomic 3D Reconstruction Pipelines**  
+   Develop reconstruction workflows that are **modular, user-controllable, and automation-oriented**, reducing manual intervention and improving usability and adoption by environmental scientists and practitioners.
 
-2. **Learning-Based Data Selection for Glacial Scenes**  
-   Investigate deep learning methods for **image subset selection, view prioritization, and feature extraction** tailored to glacier environments, minimizing redundant observations while preserving geometric completeness.
+2. **Computational Efficiency**  
+   Investigate methods to reduce **computational cost, memory consumption, and processing time** in 3D reconstruction pipelines through **learning-assisted data selection, representation, and optimization**.
 
-3. **Robust Reconstruction Under Glacial Challenges**  
-   Address glacier-specific visual challenges—such as **low texture, repetitive patterns, illumination variation, and surface deformation**—using learning-assisted feature matching and semantic filtering.
-
-4. **Hybrid Geometry–Deep Learning Frameworks**  
-   Develop hybrid systems that combine **classical photogrammetry and Structure-from-Motion (SfM)** principles with **neural representations** to improve robustness, efficiency, and scalability.
-
-5. **Validation on Real-World Glacier Datasets**  
-   Evaluate the proposed methods on real glacier datasets, demonstrating improvements in **runtime efficiency, scalability, and reconstruction accuracy** compared to conventional 3D reconstruction pipelines.
+3. **Scalability to Large-Scale Environmental Data**  
+   Design reconstruction approaches that scale effectively to **large spatial extents, dense multi-view image collections, and long-term environmental monitoring datasets**, without incurring prohibitive computational overhead.
 
 ---
 
 ## One-Sentence Summary (for Slides)
 
-This PhD aims to enable **efficient and scalable 3D glacier reconstruction** by leveraging **deep learning to optimize data selection, representation, and geometry-based reconstruction pipelines**.
+This PhD develops **modular and automated 3D reconstruction pipelines for environmental informatics**, emphasizing **computational efficiency and scalability to large-scale datasets**, with **glacier modeling** as a representative case study.

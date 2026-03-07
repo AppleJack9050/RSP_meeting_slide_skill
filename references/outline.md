@@ -15,19 +15,16 @@
 5. **Work Completed**
    - Summary of completed research activities
 
-6. **Key Results / Findings**
-   - Representative outcomes or observations
-
-7. **Publications & Outputs**
+6. **Publications & Outputs**
    - Published, submitted, or in-progress work
 
-8. **Current Work**
+7. **Current Work**
    - Research strands actively being developed
 
-9. **Next Research Steps**
+8. **Next Research Steps**
    - Planned extensions or continuation of work
 
-10. **Summary & Direction**
+9. **Summary & Direction**
     - Consolidated view of progress and trajectory
 
 ---
